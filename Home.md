@@ -6,4 +6,4 @@ Welcome to the zhiyin wiki!
 
 app下载地址：zydz.me
 
-客服邮箱：zhiyin@gmail.com
+客服邮箱：zhiyinapp@gmail.com
